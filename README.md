@@ -46,4 +46,4 @@ I’m a backend developer passionate about building efficient and scalable solut
 
 <p></p>
 
-> *"You can’t have great software without a great team."*
+> *"The computer was born to solve problems that did not exist before."*
