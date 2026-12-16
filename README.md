@@ -46,4 +46,4 @@ I’m a backend developer passionate about building efficient and scalable solut
 
 <p></p>
 
-> *"Learning never exhausts the mind."*
+> *"Fall in love with the process and the results will come."*
