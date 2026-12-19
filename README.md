@@ -46,4 +46,4 @@ I’m a backend developer passionate about building efficient and scalable solut
 
 <p></p>
 
-> *"The future depends on what you do today."*
+> *"In order to be irreplaceable, one must always be different."*
