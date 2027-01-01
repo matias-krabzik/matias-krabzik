@@ -46,4 +46,4 @@ I’m a backend developer passionate about building efficient and scalable solut
 
 <p></p>
 
-> *"In order to be irreplaceable, one must always be different."*
+> *"Success usually comes to those who are too busy to be looking for it."*
